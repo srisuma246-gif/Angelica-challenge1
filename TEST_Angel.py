@@ -36,3 +36,4 @@ with open('index.md', 'r', encoding='utf-8') as f:
 parts = content.split('```')
 ascii_art = parts[3].strip()
 print("Score:", computePolkadotScore(ascii_art))
+#sumathi test
